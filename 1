@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali Habiboglu - Spintronics & Device Physics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #4f46e5; /* Indigo 600 */
+            --primary-light: #818cf8; /* Indigo 400 */
+            --background: #0f172a; /* Slate 900 */
+            --text-color: #e2e8f0; /* Slate 200 */
+            --accent-color: #3b82f6; /* Blue 500 for links/buttons */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--background);
+            color: var(--text-color);
+        }
+        .section-header {
+            border-left: 4px solid var(--primary-light);
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        .skill-badge {
+            background-color: #1e293b; /* Slate 800 */
+            color: var(--primary-light);
+        }
+        .card {
+            background-color: #1a2333; /* Slightly darker than section background */
+        }
+        .project-highlight {
+            border-left: 2px solid var(--primary-color);
+        }
+    </style>
+</head>
+
+<body>
+    <div id="app" class="min-h-screen">
+        <header class="bg-slate-900 shadow-xl border-b border-indigo-900">
+            <div class="max-w-6xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+                <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-white">Ali Habiboglu</h1>
+                <p class="mt-2 text-xl font-medium text-indigo-400">
+                    PhD Candidate | Semiconductor Research | Spintronics | Device Physics
+                </p>
+                <div class="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
+                    <a href="mailto:alitahahabiboglu@gmail.com" class="text-slate-300 hover:text-accent-color transition duration-300">
+                        <span class="mr-1">📧</span> alitahahabiboglu@gmail.com
+                    </a>
+                    <a href="tel:+15204619724" class="text-slate-300 hover:text-accent-color transition duration-300">
+                        <span class="mr-1">📞</span> +1(520)461-9724
+                    </a>
+                    <a href="https://scholar.google.com/citations?user=w_5i1ywAAAAJ&hl=en" target="_blank" class="text-slate-300 hover:text-accent-color transition duration-300">
+                        <span class="mr-1">🔗</span> Google Scholar
+                    </a>
+                    <a href="https://orcid.org/0000-0002-6725-2208" target="_blank" class="text-slate-300 hover:text-accent-color transition duration-300">
+                        <span class="mr-1">🔗</span> Orcid
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <main class="max-w-6xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+
+            <!-- Summary/Bio Section -->
+            <section class="mb-12">
+                <div class="section-header">
+                    <h2 class="text-3xl font-bold text-white">About Me</h2>
+                </div>
+                <p class="text-lg leading-relaxed">
+                    I am a physicist with a passion of **bridging physics and engineering**. I have **12+ years of experience** in semiconductor research, device fabrication, and spintronics. My expertise spans device physics, fab (thin-film deposition with PVD, photolithography, etching) and physical/electrical characterization methods (SEM, AFM/MFM, XRD, PPMS, high-frequency/DC testing).
+                </p>
+                <p class="mt-4 text-lg leading-relaxed">
+                    Throughout my Ph.D. at the University of Arizona and collaborations with industry partners (SRC, DARPA, NSF), I contributed to developing high-performance Magnetic Tunnel Junctions (MTJs), ultra-fast switching mechanisms, and superconducting devices.
+                </p>
+            </section>
+
+            <!-- Skills Section -->
+            <section class="mb-12">
+                <div class="section-header">
+                    <h2 class="text-3xl font-bold text-white">Core Expertise</h2>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                    <span class="skill-badge text-sm font-semibold px-4 py-1.5 rounded-full shadow-lg">Spintronics</span>
+                    <span class="skill-badge text-sm font-semibold px-4 py-1.5 rounded-full shadow-lg">Device Physics</span>
+                    <span class="skill-badge text-sm font-semibold px-4 py-1.5 rounded-full shadow-lg">Thin-Film PVD</span>
+                    <span class="skill-badge text-sm font-semibold px-4 py-1.5 rounded-full shadow-lg">Photolithography & Etching</span>
+                    <span class="skill-badge text-sm font-semibold px-4 py-1.5 rounded-full shadow-lg">MOKE & VSM (Temp. Dependent)</span>
+                    <span class="skill-badge text-sm font-semibold px-4 py-1.5 rounded-full shadow-lg">PPMS & SQUID</span>
+                    <span class="skill-badge text-sm font-semibold px-4 py-1.5 rounded-full shadow-lg">High-Frequency Electrical Testing</span>
+                    <span class="skill-badge text-sm font-semibold px-4 py-1.5 rounded-full shadow-lg">LabVIEW & Python</span>
+                    <span class="skill-badge text-sm font-semibold px-4 py-1.5 rounded-full shadow-lg">SPC & DOE (JMP/MiniTab)</span>
+                </div>
+            </section>
+
+            <!-- Research Experience Section -->
+            <section class="mb-12">
+                <div class="section-header">
+                    <h2 class="text-3xl font-bold text-white">Research & Development</h2>
+                </div>
+                
+                <div class="card p-6 rounded-lg shadow-2xl transition hover:shadow-indigo-500/30">
+                    <h3 class="text-xl font-semibold text-primary-light">Graduate Research Assistant</h3>
+                    <p class="text-slate-400 mt-1">University of Arizona, Tucson, AZ | (Graduating Dec 2026)</p>
+                    <p class="text-slate-300 mt-3">Worked on 11 projects and Led 6 of them by conducting R&D, manufacturing, testing, and reporting.</p>
+                    
+                    <ul class="mt-4 space-y-3">
+                        <li class="project-highlight pl-3">Designed, Fabricated, and Tested 200+ Magnetic Tunnel Junction (MTJ) chips using thin-film deposition and nanolithography.</li>
+                        <li class="project-highlight pl-3">**Equipment Customization and Efficiency:** Built and refurbished advanced lab equipment, including designing and setting up a UHV RTA system. I also **modified PVD systems to increase chip fabrication speed by 4 times** and capacity by 3 times.</li>
+                        <li class="project-highlight pl-3">**Automated Testing:** Designed automated electrical test systems using LabVIEW, which increased testing speed six-fold, and optimized the data analysis workflow using Python.</li>
+                        <li class="project-highlight pl-3">**Advanced Characterization:** Set up a MOKE measurement system and upgraded the VSM with high and low-temperature options. Proficiently used tools like SEM, AFM/MFM, and XRR/XRD to characterize materials.</li>
+                        <li class="project-highlight pl-3">**IP & Publications:** Contributed to the research resulting in **1 Patent** and **9 peer-reviewed publications**. I also serve as a reviewer for IEEE, ACS journals, and Applied Physics Letters.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Education & Outreach Section -->
+            <section class="mb-12">
+                <div class="section-header">
+                    <h2 class="text-3xl font-bold text-white">Education & Outreach</h2>
+                </div>
+                
+                <div class="space-y-6">
+                    <!-- Academic Education -->
+                    <div class="card p-6 rounded-lg shadow-lg">
+                        <h3 class="text-xl font-semibold text-primary-light">Ph.D. in Physics (Experimental)</h3>
+                        <p class="text-slate-400">University of Arizona, Tucson, AZ | Expected Graduation: Dec 2026</p>
+                        <h3 class="text-xl font-semibold text-primary-light mt-3">M.S. in Physics</h3>
+                        <p class="text-slate-400">University of Arizona, Tucson, AZ | 2022</p>
+                        <h3 class="text-xl font-semibold text-primary-light mt-3">B.Sc. in Physics</h3>
+                        <p class="text-slate-400">Bogazici University, Istanbul, Turkey | 2016</p>
+                    </div>
+
+                    <!-- Outreach/Teaching -->
+                    <div class="card p-6 rounded-lg shadow-lg">
+                        <h3 class="text-xl font-semibold text-primary-light">Academic Outreach & Training</h3>
+                        <p class="mt-2">
+                            **Emtech Institute Courses:** Beyond research, we created courses from "Semiconductor Physics" to "VLSI design" in Emtech Institute together with engineers from different companies including Skywater Technologies for 6 months.
+                        </p>
+                        <p class="mt-2">
+                            We trained around **40 professors and PhD students** from two Universities including Tecnológico de Monterrey (#2 in Mexico). This experience highlights my communication skills and ability to share complex technical knowledge.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="bg-slate-900 border-t border-indigo-900 mt-12 py-6">
+            <div class="max-w-6xl mx-auto text-center text-slate-500">
+                <p>&copy; 2024 Ali Habiboglu. Built with Physics & Engineering.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html> 
